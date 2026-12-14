@@ -102,5 +102,10 @@ jobs:
             echo "PDF unchanged; nothing to commit."
           else
             git commit -m "Update CV from Overleaf"
-            git push
+            # main may have moved while the CV compiled (e.g. a site edit); rebase and retry
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && exit 0
+              sleep 10
+            done
+            exit 1
           fi
