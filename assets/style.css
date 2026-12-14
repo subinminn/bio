@@ -38,7 +38,7 @@ a:hover{color:var(--blue)}
 .hero{padding:64px 0 52px;border-bottom:1px solid var(--line)}
 .hero .inner{display:flex;gap:56px;align-items:center;margin-bottom:32px}
 .hero .headshot{flex:0 0 auto}
-.hero .headshot img{display:block;width:196px;height:245px;border-radius:6px;object-fit:cover;border:4px solid var(--bg-tint);box-shadow:0 1px 3px rgba(0,39,76,.15)}
+.hero .headshot img{display:block;width:240px;height:300px;border-radius:6px;object-fit:cover;border:4px solid var(--bg-tint);box-shadow:0 1px 3px rgba(0,39,76,.15)}
 .hero .text{flex:1}
 .eyebrow{color:var(--blue-soft);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
 .hero h1{font-size:40px;line-height:1.15;margin-bottom:10px}
@@ -133,6 +133,7 @@ section.block:last-of-type{border-bottom:none}
   .topbar nav{gap:20px;flex-wrap:wrap;justify-content:center}
   .hero{padding:44px 0 40px}
   .hero .inner{flex-direction:column;text-align:center;gap:28px}
+  .hero .headshot img{width:200px;height:250px}
   .hero h1{font-size:30px}
   .hero .cta-row{justify-content:center}
   .page-hero{padding:36px 0 30px}
