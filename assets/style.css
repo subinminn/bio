@@ -13,7 +13,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:38px}
 body{
   background:var(--bg);color:var(--ink);
-  font-family:'Source Sans 3',-apple-system,BlinkMacSystemFont,sans-serif;
+  font-family:'Newsreader',Georgia,serif;
   font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;
 }
 h1,h2,h3{font-family:'Newsreader',Georgia,serif;font-weight:600;color:var(--blue)}
@@ -27,10 +27,10 @@ a:hover{color:var(--blue)}
 /* ---- Top bar ---- */
 .topbar{position:sticky;top:0;z-index:50;border-top:4px solid var(--maize);background:var(--blue);color:#fff}
 .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:15px 40px}
-.topbar .brand{color:#fff;font-weight:600;letter-spacing:.01em;font-size:16px}
+.topbar .brand{color:#fff;font-weight:600;letter-spacing:.01em;font-size:19px}
 .topbar .brand:hover{color:var(--maize)}
 .topbar nav{display:flex;gap:28px}
-.topbar nav a{color:rgba(255,255,255,.82);font-size:14px;font-weight:500;transition:.15s;padding-bottom:2px;border-bottom:2px solid transparent}
+.topbar nav a{color:rgba(255,255,255,.82);font-size:16px;font-weight:500;transition:.15s;padding-bottom:2px;border-bottom:2px solid transparent}
 .topbar nav a:hover{color:var(--maize)}
 .topbar nav a[aria-current="page"]{color:var(--maize);border-bottom-color:var(--maize)}
 
@@ -74,7 +74,7 @@ section.block:last-of-type{border-bottom:none}
 .section-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
 .section-head .num{color:var(--maize);background:var(--blue);font-size:13px;font-weight:600;padding:3px 9px;border-radius:3px}
 .section-head h2{font-size:26px}
-.col-h{font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--blue-soft);margin-bottom:8px}
+.col-h{font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--blue-soft);margin-bottom:8px}
 .col-h.spaced{margin-top:28px}
 
 /* ---- Research ---- */
