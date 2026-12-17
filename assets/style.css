@@ -52,11 +52,12 @@ a:hover{color:var(--blue)}
 
 .about-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:56px}
 .lede{font-size:17px;line-height:1.6;color:var(--ink)}
-.facts{background:var(--bg-tint);border-radius:8px;padding:24px 26px}
-.facts .fk{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--blue-soft);font-weight:600;margin-top:16px}
-.facts .fk:first-child{margin-top:0}
-.facts .fv{font-size:15px;margin-top:4px}
-.facts .fv+.fv{margin-top:6px}
+.facts{background:#fff;border:1px solid var(--line);border-top:4px solid var(--maize);border-radius:8px;padding:24px 26px;box-shadow:0 2px 12px rgba(0,39,76,.06)}
+.facts .fk{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.facts .fk::before{content:"";flex:0 0 18px;height:3px;background:var(--maize);border-radius:2px}
+.facts .fk:first-child{margin-top:0;padding-top:0;border-top:0}
+.facts .fv{font-size:14.5px;line-height:1.45;color:var(--ink);margin-top:10px;padding-left:28px}
+.facts .fv+.fv{margin-top:8px}
 
 /* ---- Sub-page header ---- */
 .page-hero{background:var(--bg-tint);border-bottom:1px solid var(--line);padding:48px 0 40px}
