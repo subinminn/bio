@@ -58,6 +58,9 @@ a:hover{color:var(--blue)}
 .facts .fk:first-child{margin-top:0;padding-top:0;border-top:0}
 .facts .fv{font-size:14.5px;line-height:1.45;color:var(--ink);margin-top:10px;padding-left:28px}
 .facts .fv+.fv{margin-top:8px}
+.facts .fv a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--maize);transition:.15s}
+.facts .fv a:hover{color:var(--blue-soft);border-bottom-color:var(--blue-soft)}
+.facts .fv .note{color:var(--muted)}
 
 /* ---- Sub-page header ---- */
 .page-hero{background:var(--bg-tint);border-bottom:1px solid var(--line);padding:48px 0 40px}
