@@ -106,6 +106,12 @@ section.block:last-of-type{border-bottom:none}
 .item .title{font-weight:600;font-size:14.5px;color:var(--ink)}
 .item .code{font-weight:600;color:var(--blue)}
 .item .sub{font-size:14px;color:var(--muted);margin-top:2px}
+/* ---- Student feedback quotes ---- */
+.quotes{display:grid;gap:18px}
+.quote{margin:0;background:var(--bg-tint);border-left:4px solid var(--maize);border-radius:6px;padding:20px 24px}
+.quote blockquote{margin:0;font-size:15px;line-height:1.65;color:var(--ink)}
+.quote figcaption{margin-top:12px;font-size:13.5px;color:var(--muted)}
+.quote figcaption::before{content:"— "}
 .item .meta{font-size:13.5px;color:var(--muted);margin-top:1px;line-height:1.4}
 
 /* ---- News ---- */
