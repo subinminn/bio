@@ -111,6 +111,7 @@ section.block:last-of-type{border-bottom:none}
 .quote{margin:0;background:var(--bg-tint);border-left:4px solid var(--maize);border-radius:6px;padding:20px 24px}
 .quote blockquote{margin:0;font-size:15px;line-height:1.65;color:var(--ink)}
 .quote blockquote strong{font-weight:600;color:var(--blue)}
+.quote .q-prompt{font-size:13px;font-weight:600;color:var(--blue-soft);margin-bottom:8px}
 .quote figcaption{margin-top:12px;font-size:13.5px;color:var(--muted)}
 .quote figcaption::before{content:"— "}
 .item .meta{font-size:13.5px;color:var(--muted);margin-top:1px;line-height:1.4}
