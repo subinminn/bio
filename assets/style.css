@@ -164,7 +164,8 @@ section.block:last-of-type{border-bottom:none}
 
 
 /* ---- Hero icon links ---- */
-.icon-row{display:flex;gap:10px;margin-top:20px}
-.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);color:var(--blue);background:#fff;transition:.15s}
-.icon-btn svg{width:19px;height:19px}
-.icon-btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.icon-row{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:20px}
+.icon-btn{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-size:14px;font-weight:600;transition:.15s}
+.icon-btn svg{width:18px;height:18px;flex:0 0 18px}
+.icon-btn:hover{color:var(--blue-soft)}
+.icon-btn:hover span{text-decoration:underline;text-underline-offset:3px}
