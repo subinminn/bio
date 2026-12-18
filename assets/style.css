@@ -148,7 +148,7 @@ section.block:last-of-type{border-bottom:none}
   .hero .inner{flex-direction:column;text-align:center;gap:28px}
   .hero .headshot img{width:200px;height:250px}
   .hero h1{font-size:30px}
-  .hero .cta-row{justify-content:center}
+  .hero .cta-row,.hero .icon-row{justify-content:center}
   .page-hero{padding:36px 0 30px}
   .page-hero h1{font-size:28px}
   .about-grid,.cols{grid-template-columns:1fr;gap:28px}
@@ -162,3 +162,9 @@ section.block:last-of-type{border-bottom:none}
 .cv-viewer canvas{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,39,76,.08)}
 .cv-status{text-align:center;color:var(--muted);padding:40px 0}
 
+
+/* ---- Hero icon links ---- */
+.icon-row{display:flex;gap:10px;margin-top:20px}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);color:var(--blue);background:#fff;transition:.15s}
+.icon-btn svg{width:19px;height:19px}
+.icon-btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
