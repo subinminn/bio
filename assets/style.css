@@ -118,6 +118,7 @@ section.block:last-of-type{border-bottom:none}
 .quote figcaption{margin-top:12px;font-size:13.5px;color:var(--muted)}
 .quote figcaption::before{content:"— "}
 .item .meta{font-size:13.5px;color:var(--muted);margin-top:1px;line-height:1.4}
+.item .desc{font-size:14px;color:var(--ink);line-height:1.55;margin-top:6px}
 
 /* ---- News ---- */
 .news .pub-item .yr{flex:0 0 76px;white-space:nowrap}
