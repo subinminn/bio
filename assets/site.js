@@ -69,3 +69,9 @@
   };
   document.head.appendChild(s);
 })();
+
+// Footer copyright year: always show the current year (2026 stays in the HTML as a fallback).
+(function () {
+  var y = String(new Date().getFullYear());
+  document.querySelectorAll('.foot .year').forEach(function (el) { el.textContent = y; });
+})();
