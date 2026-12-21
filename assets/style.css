@@ -8,6 +8,8 @@
   --line-soft:#eef1f4;
   --bg:#ffffff;
   --bg-tint:#f7f9fb;
+  --navy:#00274C;
+  --card:#ffffff;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:38px}
@@ -19,13 +21,13 @@ body{
 h1,h2,h3{font-family:'Newsreader',Georgia,serif;font-weight:600;color:var(--blue)}
 a{color:var(--blue-soft);text-decoration:none}
 a:hover{color:var(--blue)}
-::selection{background:#FFF0AE;color:var(--blue)}
+::selection{background:#FFF0AE;color:var(--navy)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 40px}
 .skip{position:absolute;left:-999px}
-.skip:focus{left:16px;top:12px;background:#fff;color:var(--blue);padding:6px 10px;z-index:100}
+.skip:focus{left:16px;top:12px;background:#fff;color:var(--navy);padding:6px 10px;z-index:100}
 
 /* ---- Top bar ---- */
-.topbar{position:sticky;top:0;z-index:50;border-top:4px solid var(--maize);background:var(--blue);color:#fff}
+.topbar{position:sticky;top:0;z-index:50;border-top:4px solid var(--maize);background:var(--navy);color:#fff}
 .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:15px 40px}
 .topbar .brand{color:#fff;font-weight:600;letter-spacing:.01em;font-size:17px}
 .topbar .brand:hover{color:var(--maize)}
@@ -43,9 +45,9 @@ a:hover{color:var(--blue)}
 .eyebrow{color:var(--blue-soft);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
 .hero h1{font-size:40px;line-height:1.15;margin-bottom:10px}
 .hero .text p{color:var(--muted);font-size:15.5px;max-width:640px;margin-bottom:18px}
-.jm-badge{display:inline-block;background:var(--maize);color:var(--blue);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:3px;margin-bottom:12px}
+.jm-badge{display:inline-block;background:var(--maize);color:var(--navy);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:3px;margin-bottom:12px}
 .cta-row{display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;padding:11px 20px;border-radius:4px;font-size:14px;font-weight:600;transition:.15s}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;padding:11px 20px;border-radius:4px;font-size:14px;font-weight:600;transition:.15s}
 .btn:hover{background:var(--blue-soft);color:#fff}
 .btn.alt{background:transparent;color:var(--blue);border:1.5px solid var(--line)}
 .btn.alt:hover{border-color:var(--blue);color:var(--blue)}
@@ -53,7 +55,7 @@ a:hover{color:var(--blue)}
 .about-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:56px}
 .lede{font-size:15.5px;line-height:1.6;color:var(--ink)}
 .lede strong{font-weight:600;color:var(--blue)}
-.facts{background:#fff;border:1px solid var(--line);border-top:4px solid var(--maize);border-radius:8px;padding:24px 26px;box-shadow:0 2px 12px rgba(0,39,76,.06)}
+.facts{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--maize);border-radius:8px;padding:24px 26px;box-shadow:0 2px 12px rgba(0,39,76,.06)}
 .facts .fk{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
 .facts .fk::before{content:"";flex:0 0 18px;height:3px;background:var(--maize);border-radius:2px}
 .facts .fk:first-child{margin-top:0;padding-top:0;border-top:0}
@@ -73,16 +75,16 @@ a:hover{color:var(--blue)}
 section.block{padding:48px 0;border-bottom:1px solid var(--line)}
 section.block:last-of-type{border-bottom:none}
 .section-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
-.section-head .num{color:var(--maize);background:var(--blue);font-size:13px;font-weight:600;padding:3px 9px;border-radius:3px}
+.section-head .num{color:var(--maize);background:var(--navy);font-size:13px;font-weight:600;padding:3px 9px;border-radius:3px}
 .section-head h2{font-size:26px}
 .col-h{font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--blue-soft);margin-bottom:8px}
 .col-h.spaced{margin-top:28px}
 
 /* ---- Research ---- */
 .interest-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.interest-tags span{background:#fff;color:var(--blue);border:1px solid var(--line);padding:6px 13px;border-radius:20px;font-size:13.5px;font-weight:500}
-.book-card{background:var(--blue);color:#fff;border-radius:10px;padding:22px 26px}
-.book-card .tag{display:inline-block;background:var(--maize);color:var(--blue);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;border-radius:3px;margin-bottom:10px}
+.interest-tags span{background:var(--card);color:var(--blue);border:1px solid var(--line);padding:6px 13px;border-radius:20px;font-size:13.5px;font-weight:500}
+.book-card{background:var(--navy);color:#fff;border-radius:10px;padding:22px 26px}
+.book-card .tag{display:inline-block;background:var(--maize);color:var(--navy);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;border-radius:3px;margin-bottom:10px}
 .book-card h3{color:#fff;font-size:20px;line-height:1.4;margin-bottom:8px}
 .book-card p{color:rgba(255,255,255,.82);font-size:14.5px;line-height:1.6}
 .book-card .meta{margin-top:10px;font-size:14px;color:rgba(255,255,255,.65)}
@@ -96,8 +98,8 @@ section.block:last-of-type{border-bottom:none}
 .badge{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-left:8px;position:relative;top:-1px}
 .badge.progress{background:#fff2cc;color:#8a6d00}
 .badge.review{background:#e6eef5;color:var(--blue-soft)}
-.doi-btn{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--bg-tint);margin-left:6px;vertical-align:middle;transition:.15s}
-.doi-btn:hover{background:var(--maize)}
+.doi-btn{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--bg-tint);margin-left:6px;vertical-align:middle;color:var(--blue-soft);transition:.15s}
+.doi-btn:hover{background:var(--maize);color:var(--navy)}
 .doi-btn svg{width:11px;height:11px}
 
 /* ---- Two-column lists (teaching, projects, CV) ---- */
@@ -126,13 +128,13 @@ section.block:last-of-type{border-bottom:none}
 .more-btn:hover{color:var(--blue)}
 
 /* ---- Contact footer ---- */
-.contact{background:var(--blue);color:#fff}
+.contact{background:var(--navy);color:#fff}
 .contact .wrap{padding:56px 40px}
 .contact-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
 .contact h2{color:#fff;font-size:28px;margin-bottom:14px}
 .contact p{color:rgba(255,255,255,.75);max-width:440px;margin-bottom:22px}
-.contact .btn{background:var(--maize);color:var(--blue)}
-.contact .btn:hover{background:#ffd94d;color:var(--blue)}
+.contact .btn{background:var(--maize);color:var(--navy)}
+.contact .btn:hover{background:#ffd94d;color:var(--navy)}
 .cinfo .k{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--maize);font-weight:700;margin-top:16px}
 .cinfo .k:first-child{margin-top:0}
 .cinfo a,.cinfo span{color:rgba(255,255,255,.9);font-size:14px;display:block;margin-top:3px}
@@ -169,3 +171,31 @@ section.block:last-of-type{border-bottom:none}
 .icon-btn svg{width:18px;height:18px;flex:0 0 18px}
 .icon-btn:hover{color:var(--blue-soft)}
 .icon-btn:hover span{text-decoration:underline;text-underline-offset:3px}
+
+/* ---- Dark mode (follows the visitor's system setting) ---- */
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --blue:#dce8f5;
+    --blue-soft:#8dbbe8;
+    --ink:#d9e1e9;
+    --muted:#98a7b6;
+    --line:#2b3a49;
+    --line-soft:#223040;
+    --bg:#0e1823;
+    --bg-tint:#16222f;
+    --card:#142030;
+    --navy:#00274C;
+  }
+  .topbar{border-bottom:1px solid #1c3550}
+  .contact{border-top:1px solid #1c3550}
+  .hero .headshot img{box-shadow:0 1px 6px rgba(0,0,0,.5)}
+  .facts{box-shadow:none}
+  .btn:hover{background:#0a3a6b}
+  .btn.alt:hover{border-color:var(--blue-soft)}
+  .book-card{border:1px solid #1c3550}
+  .badge.progress{background:rgba(255,203,5,.16);color:#ffd84d}
+  .badge.review{background:rgba(141,187,232,.16);color:var(--blue-soft)}
+  .cv-viewer canvas{border-color:transparent;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+  ::selection{background:#ffcb05;color:var(--navy)}
+}
